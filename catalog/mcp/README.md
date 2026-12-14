@@ -1,6 +1,6 @@
 # 🔌 MCP Servers
 
-> 5220 Model Context Protocol servers that connect AI agents to external tools, databases, and services.
+> 5213 Model Context Protocol servers that connect AI agents to external tools, databases, and services.
 >
 > [Back to main →](../../README.md) · [Browse interactively →](https://zgsm-ai.github.io/everything-ai-coding/#/browse?type=mcp)
 
@@ -10,15 +10,15 @@
 
 | # | Name | Description | ⭐ Stars | Status | Score | Updated | Category | Tags |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [Headroom](https://github.com/headroomlabs-ai/headroom) | AI context compression layer for agents, reducing token usage 60-95% with revers... | 81.7k | 🟢 Active | 98 | 2026-06-15 | frontend | `agent`, `ai`, `anthropic` |
-| 2 | [upstash/context7](https://github.com/upstash/context7) | An MCP server that injects real-time, version-specific library documentation and... | 66.0k | 🟢 Active | 98 | 2026-05-26 | ai-ml | `llm`, `mcp`, `mcp-server` |
-| 3 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Official Google MCP server enabling AI coding agents to control Chrome DevTools ... | 61.6k | 🟢 Active | 98 | 2026-05-31 | ai-ml | `browser`, `chrome`, `chrome-devtools` |
-| 4 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Code intelligence MCP server that indexes codebases into a persistent knowledge ... | 49.7k | 🟢 Active | 98 | 2026-06-29 | database | `aider`, `ast`, `claude-code` |
-| 5 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Official Microsoft MCP server enabling AI to control web browsers via Playwright... | 40.6k | 🟢 Active | 98 | 2026-05-09 | testing | `playwright`, `mcp`, `browser` |
-| 6 | [googleapis/genai-toolbox](https://github.com/googleapis/mcp-toolbox) | An open-source MCP server connecting AI agents and IDEs to enterprise databases ... | 17.1k | 🟢 Active | 98 | 2026-06-11 | backend | `go`, `agent`, `agents` |
+| 1 | [Headroom](https://github.com/headroomlabs-ai/headroom) | AI context compression layer for agents, reducing token usage 60-95% with revers... | 82.1k | 🟢 Active | 98 | 2026-06-15 | frontend | `agent`, `ai`, `anthropic` |
+| 2 | [upstash/context7](https://github.com/upstash/context7) | An MCP server that injects real-time, version-specific library documentation and... | 66.4k | 🟢 Active | 98 | 2026-05-26 | ai-ml | `llm`, `mcp`, `mcp-server` |
+| 3 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Official Google MCP server enabling AI coding agents to control Chrome DevTools ... | 63.6k | 🟢 Active | 98 | 2026-05-31 | ai-ml | `browser`, `chrome`, `chrome-devtools` |
+| 4 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Code intelligence MCP server that indexes codebases into a persistent knowledge ... | 50.0k | 🟢 Active | 98 | 2026-06-29 | database | `aider`, `ast`, `claude-code` |
+| 5 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Official Microsoft MCP server enabling AI to control web browsers via Playwright... | 41.0k | 🟢 Active | 98 | 2026-05-09 | testing | `playwright`, `mcp`, `browser` |
+| 6 | [googleapis/genai-toolbox](https://github.com/googleapis/mcp-toolbox) | An open-source MCP server connecting AI agents and IDEs to enterprise databases ... | 17.2k | 🟢 Active | 98 | 2026-06-11 | backend | `go`, `agent`, `agents` |
 | 7 | [MCP Inspector](https://github.com/modelcontextprotocol/inspector) | A developer tool for visually testing and debugging MCP servers via a web UI or ... | 9.2k | 🟢 Active | 98 | 2026-04-14 | testing | — |
 | 8 | [AWS MCP Servers](https://github.com/awslabs/mcp) | Suite of 50+ MCP servers enabling AI coding assistants to interact with AWS serv... | 8.6k | 🟢 Active | 98 | 2026-04-15 | devops | `aws`, `mcp`, `mcp-servers` |
-| 9 | [idosal/git-mcp](https://github.com/idosal/git-mcp) | A remote MCP server that connects AI coding assistants to GitHub repositories fo... | 8.5k | 🟢 Active | 98 | 2026-05-08 | ai-ml | `git`, `agentic-ai`, `agents` |
+| 9 | [idosal/git-mcp](https://github.com/idosal/git-mcp) | A remote MCP server that connects AI coding assistants to GitHub repositories fo... | 8.6k | 🟢 Active | 98 | 2026-05-08 | ai-ml | `git`, `agentic-ai`, `agents` |
 | 10 | [Q00/ouroboros](https://github.com/Q00/ouroboros) | Spec-first AI coding Agent OS: Socratic interview, seed spec, execution contract... | 6.4k | 🟢 Active | 98 | 2026-08-31 | ai-ml | `agent-os`, `agentic-ai`, `ai-agent` |
 | 11 | [Desktop Commander MCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) | MCP server enabling Claude to execute terminal commands, manage files, and perfo... | 5.8k | 🟢 Active | 98 | 2026-04-14 | ai-ml | `agent`, `ai`, `mcp` |
 | 12 | [Godot MCP](https://github.com/Coding-Solo/godot-mcp) | MCP server enabling AI agents to interact with Godot game engine for launching, ... | 2.7k | 🟢 Active | 98 | 2026-03-18 | backend | `ai`, `mcp`, `godot` |
@@ -31,7 +31,7 @@
 | 19 | [21st.dev Magic AI Agent](https://github.com/21st-dev/magic-mcp) | AI-powered MCP server for generating UI components via natural language in IDEs ... | 4.6k | 🟢 Active | 97 | 2026-02-17 | ai-ml | — |
 | 20 | [⚡️ mcpo](https://github.com/open-webui/mcpo) | A proxy server that exposes MCP tools as OpenAPI-compatible HTTP endpoints for s... | 4.1k | 🟢 Active | 97 | 2026-02-27 | backend | `mcp`, `openapi`, `open-webui` |
 | 21 | [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) | Rust-based MCP server that compresses context for AI coding agents, reducing tok... | 4.0k | 🟢 Active | 97 | 2026-06-01 | security | `rust`, `agentic-coding`, `ai` |
-| 22 | [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) | Official Grafana MCP server enabling AI assistants to query dashboards, datasour... | 3.7k | 🟢 Active | 97 | 2026-06-01 | ai-ml | — |
+| 22 | [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) | Official Grafana MCP server enabling AI assistants to query dashboards, datasour... | 3.8k | 🟢 Active | 97 | 2026-06-01 | ai-ml | — |
 | 23 | [webclaw](https://github.com/0xMassi/webclaw) | A local-first web extraction tool that converts websites into clean markdown, JS... | 2.5k | 🟢 Active | 97 | 2026-05-31 | frontend | `ai-agents`, `ai-scraping`, `apify-alternative` |
 | 24 | [Kubernetes and OpenShift](https://github.com/containers/kubernetes-mcp-server) | A Go-based MCP server for Kubernetes and OpenShift providing CRUD operations, po... | 2.3k | 🟢 Active | 97 | 2026-05-08 | devops | `kubernetes`, `containers`, `context` |
 | 25 | [Stripe](https://github.com/stripe/ai) | Official Stripe integration for AI agents, enabling LLMs to interact with Stripe... | 2.1k | 🟢 Active | 97 | 2026-05-08 | frontend | `ai`, `gemini-cli-extension`, `llm` |
@@ -45,11 +45,11 @@
 | 33 | [npcpy](https://github.com/NPC-Worldwide/npcpy) | A Python library for building AI agents, multi-agent teams, and knowledge graphs... | 1.3k | 🟢 Active | 97 | 2026-04-15 | backend | `python`, `yaml`, `sql` |
 | 34 | [Stakpak Agent CLI](https://github.com/stakpak/cli) | An autonomous DevOps agent CLI with TUI that runs 24/7, manages infrastructure, ... | 1.2k | 🟢 Active | 97 | 2026-04-14 | backend | — |
 | 35 | [🪐✨ Jupyter MCP Server](https://github.com/datalayer/jupyter-mcp-server) | MCP server enabling AI to interact with Jupyter notebooks in real-time for code ... | 959 | 🟢 Active | 97 | 2026-04-05 | ai-ml | `tools`, `ai`, `jupyter` |
-| 36 | [ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) | Official ClickHouse MCP server enabling SQL queries and schema exploration throu... | 922 | 🟢 Active | 97 | 2026-05-08 | tooling | — |
+| 36 | [ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) | Official ClickHouse MCP server enabling SQL queries and schema exploration throu... | 930 | 🟢 Active | 97 | 2026-05-08 | tooling | — |
 | 37 | [MCP Framework](https://github.com/QuantGeekDev/mcp-framework) | A TypeScript framework for building MCP servers with automatic tool discovery, m... | 907 | 🟢 Active | 97 | 2026-04-05 | frontend | `mcp`, `claude`, `llm` |
 | 38 | [Kubectl MCP Tool](https://github.com/rohitg00/kubectl-mcp-server) | MCP server enabling AI assistants like Claude and Cursor to manage Kubernetes cl... | 856 | 🟢 Active | 97 | 2026-04-08 | devops | `kubernetes`, `devops`, `ai` |
-| 39 | [clojure-mcp](https://github.com/bhauman/clojure-mcp) | MCP server providing REPL integration and Clojure-aware editing tools for AI-ass... | 790 | 🟢 Active | 97 | 2026-04-20 | tooling | `mcp-server`, `clojure`, `repl` |
-| 40 | [SonarQube](https://github.com/SonarSource/sonarqube-mcp-server) | MCP server integrating AI agents with SonarQube for code quality, security analy... | 698 | 🟢 Active | 97 | 2026-05-08 | security | `agent`, `ai`, `code-quality` |
+| 39 | [clojure-mcp](https://github.com/bhauman/clojure-mcp) | MCP server providing REPL integration and Clojure-aware editing tools for AI-ass... | 793 | 🟢 Active | 97 | 2026-04-20 | tooling | `mcp-server`, `clojure`, `repl` |
+| 40 | [SonarQube](https://github.com/SonarSource/sonarqube-mcp-server) | MCP server integrating AI agents with SonarQube for code quality, security analy... | 702 | 🟢 Active | 97 | 2026-05-08 | security | `agent`, `ai`, `code-quality` |
 | 41 | [Google Cloud Run](https://github.com/GoogleCloudPlatform/cloud-run-mcp) | MCP server enabling AI agents to deploy and manage applications on Google Cloud ... | 643 | 🟢 Active | 97 | 2026-06-04 | backend | `go`, `google-cloud`, `google-cloud-run` |
 | 42 | [sentry-mcp](https://github.com/getsentry/sentry-mcp) | MCP server enabling AI coding assistants to interact with Sentry for error track... | 609 | 🟢 Active | 97 | 2026-04-15 | ai-ml | `tag-production`, `mcp-server` |
 | 43 | [MCP Client for Ollama (ollmcp)](https://github.com/jonigl/mcp-client-for-ollama) | A Python terminal client for interacting with MCP servers using Ollama LLMs, fea... | 582 | 🟢 Active | 97 | 2026-04-14 | backend | `open-source`, `ai`, `mcp` |
@@ -69,52 +69,52 @@
 | 57 | [benborla29/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) | MCP server for MySQL database integration with AI coding assistants, featuring S... | 2.2k | 🟢 Active | 96 | 2026-03-10 | backend | `mysql`, `nodejs` |
 | 58 | [Office-PowerPoint-MCP-Server](https://github.com/GongRzhe/Office-PowerPoint-MCP-Server) | An MCP server for PowerPoint manipulation using python-pptx, offering 34 tools f... | 1.6k | 🟡 Stale | 96 | 2025-12-31 | backend | — |
 | 59 | [Swiss Army Knife for MCP Servers](https://github.com/f/mcptools) | A comprehensive CLI tool for interacting with MCP servers, supporting multiple t... | 1.5k | 🟡 Stale | 96 | 2025-12-18 | tooling | `mcp`, `mcp-server`, `modelcontextprotocol` |
-| 60 | [caol64/wenyan-mcp](https://github.com/caol64/wenyan-mcp) | An MCP server that lets AI assistants format Markdown and publish articles direc... | 1.4k | 🟢 Active | 96 | 2026-04-29 | ai-ml | `mcp-server`, `wechat`, `wenyan` |
-| 61 | [crw](https://github.com/fastcrw/crw) | Self-hosted Rust web scraper with built-in MCP server, Firecrawl-compatible API,... | 1.4k | 🟢 Active | 96 | 2026-06-10 | frontend | `rust`, `ai`, `ai-agents` |
+| 60 | [crw](https://github.com/fastcrw/crw) | Self-hosted Rust web scraper with built-in MCP server, Firecrawl-compatible API,... | 1.4k | 🟢 Active | 96 | 2026-06-10 | frontend | `rust`, `ai`, `ai-agents` |
+| 61 | [caol64/wenyan-mcp](https://github.com/caol64/wenyan-mcp) | An MCP server that lets AI assistants format Markdown and publish articles direc... | 1.4k | 🟢 Active | 96 | 2026-04-29 | ai-ml | `mcp-server`, `wechat`, `wenyan` |
 | 62 | [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records coding-agent runs and replays them offline byte-for-byte, forks from che... | 1.3k | 🟢 Active | 96 | 2026-10-01 | ai-ml | `agent-debugging`, `agent-tracing`, `ai-agent` |
-| 63 | [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) | Deterministic multi-agent CLI orchestrator that runs 44 coding agents in paralle... | 1.2k | 🟢 Active | 96 | 2026-06-10 | backend | `git`, `agent-fleet`, `agent-governance` |
-| 64 | [yurineko73/Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native) | A Godot Engine MCP plugin enabling AI assistants to directly interact with proje... | 891 | 🟢 Active | 96 | 2026-06-16 | backend | `go` |
-| 65 | [Neon](https://github.com/neondatabase/mcp-server-neon) | Official Neon MCP server enabling natural language management of Neon Postgres d... | 670 | 🟢 Active | 96 | 2026-06-05 | database | `postgres` |
-| 66 | [Muvon/octocode](https://github.com/Muvon/octocode) | Rust-based semantic code indexer that builds GraphRAG knowledge graphs and expos... | 532 | 🟢 Active | 96 | 2026-06-09 | backend | `rust`, `ai`, `ai-agents` |
+| 63 | [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) | Deterministic multi-agent CLI orchestrator that runs 44 coding agents in paralle... | 1.2k | 🟢 Active | 96 | 2026-06-10 | backend | `git`, `agent-governance`, `agent-infrastructure` |
+| 64 | [yurineko73/Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native) | A Godot Engine MCP plugin enabling AI assistants to directly interact with proje... | 897 | 🟢 Active | 96 | 2026-06-16 | backend | `go` |
+| 65 | [Neon](https://github.com/neondatabase/mcp-server-neon) | Official Neon MCP server enabling natural language management of Neon Postgres d... | 672 | 🟢 Active | 96 | 2026-06-05 | database | `postgres` |
+| 66 | [Muvon/octocode](https://github.com/Muvon/octocode) | Rust-based semantic code indexer that builds GraphRAG knowledge graphs and expos... | 531 | 🟢 Active | 96 | 2026-06-09 | backend | `rust`, `ai`, `ai-agents` |
 | 67 | [n8n Workflow Builder MCP Server](https://github.com/makafeli/n8n-workflow-builder) | MCP server enabling AI assistants to manage n8n workflows programmatically via n... | 502 | 🟢 Active | 96 | 2026-03-19 | tooling | — |
 | 68 | [FreePeak/db-mcp-server](https://github.com/FreePeak/db-mcp-server) | A Go-based MCP server enabling AI assistants to interact with multiple databases... | 488 | 🟢 Active | 96 | 2026-04-19 | backend | `go`, `mysql`, `database-mcp-server` |
-| 69 | [Episkey-G/GrokSearch-rs](https://github.com/Episkey-G/GrokSearch-rs) | Rust MCP server providing Grok/OpenAI-compatible web search with Tavily/Firecraw... | 457 | 🟢 Active | 96 | 2026-06-12 | backend | `rust` |
-| 70 | [activeing123/mcptoon](https://github.com/activeing123/mcptoon) | Zero-dependency MCP CLI that compresses tool/skill catalogs into compact views a... | 447 | 🟢 Active | 96 | 2026-10-05 | ai-ml | `agent-skills`, `claude`, `claude-code` |
-| 71 | [Godot-MCP](https://github.com/IvanMurzak/Godot-MCP) | MCP server and Godot editor addon that lets AI agents create nodes, edit scenes,... | 406 | 🟢 Active | 96 | 2026-08-24 | backend | `go`, `ai`, `ai-integration` |
+| 69 | [Episkey-G/GrokSearch-rs](https://github.com/Episkey-G/GrokSearch-rs) | Rust MCP server providing Grok/OpenAI-compatible web search with Tavily/Firecraw... | 456 | 🟢 Active | 96 | 2026-06-12 | backend | `rust` |
+| 70 | [activeing123/mcptoon](https://github.com/activeing123/mcptoon) | Zero-dependency MCP CLI that compresses tool/skill catalogs into compact views a... | 452 | 🟢 Active | 96 | 2026-10-05 | ai-ml | `agent-skills`, `claude`, `claude-code` |
+| 71 | [Godot-MCP](https://github.com/IvanMurzak/Godot-MCP) | MCP server and Godot editor addon that lets AI agents create nodes, edit scenes,... | 431 | 🟢 Active | 96 | 2026-08-24 | backend | `go`, `ai`, `ai-integration` |
 | 72 | [Apache Doris](https://github.com/apache/doris-mcp-server) | MCP server for Apache Doris enabling AI-assisted database interactions, query ex... | 362 | 🟢 Active | 96 | 2026-03-13 | ai-ml | `ai`, `lakehouse`, `mcp` |
 | 73 | [tfmcp: Terraform Model Context Protocol Tool](https://github.com/nwiizo/tfmcp) | An MCP server tool enabling AI assistants like Claude to manage Terraform infras... | 360 | 🟢 Active | 96 | 2026-03-26 | devops | `mcp`, `terraform`, `mcp-server` |
 | 74 | [Laravel MCP Server by OP.GG](https://github.com/opgginc/laravel-mcp-server) | A Laravel package for building route-first Model Context Protocol servers with S... | 331 | 🟢 Active | 96 | 2026-04-05 | tooling | `php`, `laravel`, `ai` |
 | 75 | [Unagi-cq/cdp-bridge-mcp](https://github.com/Unagi-cq/cdp-bridge-mcp) | MCP server bridging AI clients to real browser sessions via Chrome DevTools Prot... | 309 | 🟢 Active | 96 | 2026-06-22 | tooling | `browser-automation`, `chrome-extension`, `mcp-server` |
 | 76 | [admica/FileScopeMCP](https://github.com/admica/FileScopeMCP) | MCP server that analyzes codebase dependencies, ranks files by importance, and p... | 300 | 🟢 Active | 96 | 2026-05-08 | ai-ml | — |
-| 77 | [consult7](https://github.com/szeider/consult7) | MCP server enabling AI agents to analyze large codebases by offloading to high-c... | 295 | 🟢 Active | 96 | 2026-04-25 | backend | `go`, `openai` |
+| 77 | [consult7](https://github.com/szeider/consult7) | MCP server enabling AI agents to analyze large codebases by offloading to high-c... | 294 | 🟢 Active | 96 | 2026-04-25 | backend | `go`, `openai` |
 | 78 | [llmtrim](https://github.com/fkiene/llmtrim) | Local proxy that compresses LLM API requests to reduce token costs without chang... | 280 | 🟢 Active | 96 | 2026-06-29 | backend | `agentic-coding`, `ai`, `anthropic` |
 | 79 | [Coolify Mcp](https://github.com/StuMason/coolify-mcp) | MCP server providing 42 token-optimized tools for managing Coolify self-hosted P... | 266 | 🟢 Active | 96 | 2026-04-15 | tooling | — |
-| 80 | [win4r/codebase-memory-mcp-pro](https://github.com/win4r/codebase-memory-mcp-pro) | A pure C MCP server that builds and queries a code knowledge graph for AI agents... | 260 | 🟢 Active | 96 | 2026-06-22 | ai-ml | — |
+| 80 | [win4r/codebase-memory-mcp-pro](https://github.com/win4r/codebase-memory-mcp-pro) | A pure C MCP server that builds and queries a code knowledge graph for AI agents... | 261 | 🟢 Active | 96 | 2026-06-22 | ai-ml | — |
 | 81 | [Elasticsearch/OpenSearch MCP Server](https://github.com/cr7258/elasticsearch-mcp-server) | MCP server enabling AI assistants to interact with Elasticsearch and OpenSearch ... | 259 | 🟢 Active | 96 | 2026-02-02 | tooling | — |
 | 82 | [OpenAPI MCP Server](https://github.com/ivo-toby/mcp-openapi-server) | MCP server that converts OpenAPI specifications into tools for LLMs to interact ... | 243 | 🟢 Active | 96 | 2026-03-11 | backend | — |
-| 83 | [ozgurcd/gograph](https://github.com/ozgurcd/gograph) | A local Go static analysis engine with MCP server providing AI agents with call ... | 234 | 🟢 Active | 96 | 2026-06-17 | backend | `go`, `architecture`, `call-graph` |
+| 83 | [ozgurcd/gograph](https://github.com/ozgurcd/gograph) | A local Go static analysis engine with MCP server providing AI agents with call ... | 236 | 🟢 Active | 96 | 2026-06-17 | backend | `go`, `architecture`, `call-graph` |
 | 84 | [Razorpay MCP Server (Official)](https://github.com/razorpay/razorpay-mcp-server) | Official Razorpay MCP server providing 40+ tools for payment processing, orders,... | 216 | 🟢 Active | 96 | 2026-03-26 | tooling | `mcp`, `razorpay`, `mcp-server` |
 | 85 | [mcp-server-jdbc](https://github.com/quarkiverse/quarkus-mcp-server-examples/tree/main/jdbc) | MCP server enabling LLMs to interact with JDBC databases via queries, schema ins... | 197 | 🟢 Active | 96 | 2026-04-07 | tooling | `mcp`, `quarkus-app` |
 | 86 | [OpenAPI-MCP: Dockerized MCP Server to allow your AI agent to access any API with existing api docs](https://github.com/ckanthony/openapi-mcp) | Dockerized MCP server that auto-generates AI tool definitions from OpenAPI/Swagg... | 178 | 🟢 Active | 96 | 2026-03-21 | devops | — |
 | 87 | [MCP Access Point](https://github.com/sxhxliang/mcp-access-point) | A lightweight gateway that converts HTTP APIs into MCP servers for AI coding ass... | 169 | 🟢 Active | 96 | 2026-03-11 | tooling | — |
 | 88 | [piia-engram](https://github.com/Patdolitse/piia-engram) | Local-first MCP server providing persistent AI memory across coding tools with u... | 166 | 🟢 Active | 96 | 2026-06-10 | backend | `agent-memory`, `ai-agent`, `ai-identity` |
 | 89 | [Slack MCP Client in Go](https://github.com/tuannvm/slack-mcp-client) | A Go-based Slack bot that bridges Slack with MCP servers, enabling AI models to ... | 165 | 🟢 Active | 96 | 2026-03-02 | backend | `slack`, `mcp`, `mcp-client` |
-| 90 | [FHIR](https://github.com/wso2/fhir-mcp-server/) | MCP server for FHIR APIs enabling AI tools to securely interact with healthcare ... | 139 | 🟢 Active | 96 | 2026-05-29 | security | `fhir`, `healthcare`, `mcp` |
+| 90 | [FHIR](https://github.com/wso2/fhir-mcp-server/) | MCP server for FHIR APIs enabling AI tools to securely interact with healthcare ... | 140 | 🟢 Active | 96 | 2026-05-29 | security | `fhir`, `healthcare`, `mcp` |
 | 91 | [Easy Code Reader](https://github.com/FangYuan33/easy-code-reader) | MCP server for intelligent Java source code reading from Maven dependencies and ... | 134 | 🟢 Active | 96 | 2026-03-01 | backend | `easy-code-reader`, `java-source-code`, `mcp-server` |
 | 92 | [BrowserStack MCP Server](https://github.com/browserstack/mcp-server) | Official BrowserStack MCP server for AI-assisted test management, execution, deb... | 131 | 🟢 Active | 96 | 2026-04-13 | testing | `testing`, `automation`, `browserstack` |
 | 93 | [MCP TypeScript Template 🚀](https://github.com/cyanheads/mcp-ts-template) | A TypeScript framework for building MCP servers with declarative tools, resource... | 122 | 🟢 Active | 96 | 2026-04-13 | frontend | `template`, `mcp`, `ts` |
-| 94 | [aresyn/codex-control-plane-mcp](https://github.com/aresyn/codex-control-plane-mcp) | A persistent MCP control plane for reliable automation of long-running Codex Des... | 111 | 🟢 Active | 96 | 2026-06-21 | backend | `agent-tools`, `agentic-workflows`, `ai-agents` |
+| 94 | [aresyn/codex-control-plane-mcp](https://github.com/aresyn/codex-control-plane-mcp) | A persistent MCP control plane for reliable automation of long-running Codex Des... | 110 | 🟢 Active | 96 | 2026-06-21 | backend | `agent-tools`, `agentic-workflows`, `ai-agents` |
 | 95 | [Canvas MCP Server v2.0](https://github.com/DMontgomery40/mcp-canvas-lms) | MCP server for AI agents to interact with Canvas LMS API for course, assignment,... | 90 | 🟢 Active | 96 | 2026-03-23 | ai-ml | `mcp`, `school-education`, `canvas-lms` |
 | 96 | [lightbearco/tupper](https://github.com/lightbearco/tupper) | Local AI agent sandbox for safe code execution using Apple Containers, with E2B-... | 80 | 🟢 Active | 96 | 2026-06-23 | frontend | `typescript`, `ai-agents`, `apple-container` |
 | 97 | [Multiverse MCP Server](https://github.com/lamemind/mcp-server-multiverse) | Middleware server enabling isolated, namespaced instances of the same MCP server... | 77 | 🟢 Active | 96 | 2026-03-30 | tooling | — |
 | 98 | [CodeAlive](https://github.com/CodeAlive-AI/codealive-mcp) | MCP server providing semantic code search and codebase understanding for AI assi... | 75 | 🟢 Active | 96 | 2026-04-14 | ai-ml | `codealive`, `code-search`, `ai-assistant` |
 | 99 | [Debugg AI](https://github.com/debugg-ai/debugg-ai-mcp) | MCP server enabling AI coding agents to run end-to-end browser tests against web... | 69 | 🟢 Active | 96 | 2026-05-07 | testing | `automation`, `browser`, `end-to-end-testing` |
-| 100 | [Appwrite MCP server](https://github.com/appwrite/mcp) | An MCP server for AI-assisted management of Appwrite backend services like datab... | 62 | 🟢 Active | 96 | 2026-04-11 | tooling | — |
+| 100 | [Last9](https://github.com/last9/last9-mcp-server) | MCP server connecting AI coding assistants to production observability data (log... | 63 | 🟢 Active | 96 | 2026-05-07 | devops | `ai`, `ai-agents`, `claude` |
 
 ## Top 10 — Install Guide
 
 <details>
-<summary>⭐ <strong>Headroom</strong> (81.7k★) — AI context compression layer for agents, reducing token usag...</summary>
+<summary>⭐ <strong>Headroom</strong> (82.1k★) — AI context compression layer for agents, reducing token usag...</summary>
 
 AI context compression layer for agents, reducing token usage 60-95% with reversible compression and cross-agent memory.
 
@@ -126,7 +126,7 @@ AI context compression layer for agents, reducing token usage 60-95% with revers
 </details>
 
 <details>
-<summary>⭐ <strong>upstash/context7</strong> (66.0k★) — An MCP server that injects real-time, version-specific libra...</summary>
+<summary>⭐ <strong>upstash/context7</strong> (66.4k★) — An MCP server that injects real-time, version-specific libra...</summary>
 
 An MCP server that injects real-time, version-specific library documentation and code examples into LLM prompts to eliminate hallucinated APIs.
 
@@ -138,7 +138,7 @@ An MCP server that injects real-time, version-specific library documentation and
 </details>
 
 <details>
-<summary>⭐ <strong>ChromeDevTools/chrome-devtools-mcp</strong> (61.6k★) — Official Google MCP server enabling AI coding agents to cont...</summary>
+<summary>⭐ <strong>ChromeDevTools/chrome-devtools-mcp</strong> (63.6k★) — Official Google MCP server enabling AI coding agents to cont...</summary>
 
 Official Google MCP server enabling AI coding agents to control Chrome DevTools for debugging, performance analysis, and browser automation.
 
@@ -163,7 +163,7 @@ Official Google MCP server enabling AI coding agents to control Chrome DevTools 
 </details>
 
 <details>
-<summary>⭐ <strong>DeusData/codebase-memory-mcp</strong> (49.7k★) — Code intelligence MCP server that indexes codebases into a p...</summary>
+<summary>⭐ <strong>DeusData/codebase-memory-mcp</strong> (50.0k★) — Code intelligence MCP server that indexes codebases into a p...</summary>
 
 Code intelligence MCP server that indexes codebases into a persistent knowledge graph for AI coding agents.
 
@@ -185,7 +185,7 @@ Code intelligence MCP server that indexes codebases into a persistent knowledge 
 </details>
 
 <details>
-<summary>⭐ <strong>microsoft/playwright-mcp</strong> (40.6k★) — Official Microsoft MCP server enabling AI to control web bro...</summary>
+<summary>⭐ <strong>microsoft/playwright-mcp</strong> (41.0k★) — Official Microsoft MCP server enabling AI to control web bro...</summary>
 
 Official Microsoft MCP server enabling AI to control web browsers via Playwright for automation and data extraction.
 
@@ -209,7 +209,7 @@ Official Microsoft MCP server enabling AI to control web browsers via Playwright
 </details>
 
 <details>
-<summary>⭐ <strong>googleapis/genai-toolbox</strong> (17.1k★) — An open-source MCP server connecting AI agents and IDEs to e...</summary>
+<summary>⭐ <strong>googleapis/genai-toolbox</strong> (17.2k★) — An open-source MCP server connecting AI agents and IDEs to e...</summary>
 
 An open-source MCP server connecting AI agents and IDEs to enterprise databases for AI-assisted coding workflows.
 
@@ -275,7 +275,7 @@ Suite of 50+ MCP servers enabling AI coding assistants to interact with AWS serv
 </details>
 
 <details>
-<summary>⭐ <strong>idosal/git-mcp</strong> (8.5k★) — A remote MCP server that connects AI coding assistants to Gi...</summary>
+<summary>⭐ <strong>idosal/git-mcp</strong> (8.6k★) — A remote MCP server that connects AI coding assistants to Gi...</summary>
 
 A remote MCP server that connects AI coding assistants to GitHub repositories for up-to-date documentation and code access.
 
@@ -310,4 +310,4 @@ Resources are ranked by a composite score (0-100) combining:
 
 ---
 
-*Auto-generated from [catalog/index.json](../index.json). Last updated: 2026-12-07*
+*Auto-generated from [catalog/index.json](../index.json). Last updated: 2026-12-14*
