@@ -783,5 +783,37 @@
     "source": "curated",
     "last_synced": "2026-08-04",
     "added_at": "2026-08-04"
+  },
+  {
+    "id": "health-vietnam",
+    "name": "Health Vietnam",
+    "type": "mcp",
+    "description": "Zero-auth Streamable HTTP Remote MCP server exposing 11 read-only clinical and medical reference tools: 8-language health guide search, 2-level medical knowledge graph, ICD-10/WHO ATC hubs, and validated clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, HbA1c, FIB-4). Paired with 5 installable SKILL.md skills and a 15-language open directory (CC BY 4.0). Educational reference only; avoid sending PHI.",
+    "source_url": "https://github.com/healthvietnam/healthvietnam.com",
+    "stars": 4,
+    "category": "ai-ml",
+    "tags": [
+      "healthcare",
+      "medical-ai",
+      "clinical-calculators",
+      "knowledge-graph",
+      "remote-mcp",
+      "multilingual"
+    ],
+    "tech_stack": [
+      "typescript",
+      "cloudflare-workers",
+      "mcp"
+    ],
+    "install": {
+      "method": "mcp_config",
+      "config": {
+        "type": "http",
+        "url": "https://healthvietnam.com/mcp"
+      }
+    },
+    "source": "curated",
+    "added_at": "2026-12-18",
+    "last_synced": "2026-12-18"
   }
 ]
